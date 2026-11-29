@@ -1,38 +1,30 @@
 # Hi 👋, I'm Vivek Mishra
 
-### 💻 B.Tech CSE Student | 🌐 Aspiring Full Stack Web Developer | 📊 Data Science Enthusiast
+### 💻 B.Tech CSE Student | 🌐 Aspiring Full Stack Developer | ☕ Java • DSA • MERN
 
 📍 India
 
-- 🔭 I’m currently working on: **Personal Projects & Recipe Recommendation System**
-- 🌱 I’m currently learning: **MERN Stack, JavaScript, React, Node.js, Express.js, MongoDB, and DSA in Java**
-- 👯 I’m looking to collaborate on: **Web Development and Open Source Projects**
-- 🤝 I’m looking for help with: **Full Stack Development and System Design**
+- 🎓 Diploma in CSE (completed) · B.Tech CSE (3rd year)
+- 🌱 Currently learning: **MERN Stack (Apna College), DSA in Java**
+- 🎯 Looking for: **internships and entry-level SDE / Full Stack roles**
 - 💬 Ask me about: **HTML, CSS, JavaScript, Java, Git & GitHub**
 - 📫 How to reach me: **vivekmishra071105@gmail.com**
-- ⚡ Fun fact: **I love building projects and learning new technologies every day.**
 
+## 📂 What I'm working on
+- [dsa-java](https://github.com/vivekmishra071105/dsa-java): daily Java DSA problems, starting with arrays
+- [web-dev-daily-log](https://github.com/vivekmishra071105/web-dev-daily-log): my daily full-stack learning log
 
-## 🎯 Current Goals
-- ✅ Master MERN Stack
-- ✅ Improve DSA in Java
-- ✅ Build Full Stack Projects
-- ✅ Prepare for Software Developer Placements
+## 🎯 Goals
+- 🔄 Master the MERN stack
+- 🔄 Improve DSA in Java
+- ⬜ Build full-stack projects
+- ⬜ Prepare for software developer placements
 
-⭐ Thanks for visiting my GitHub profile!
-
-
-## 🌐 Socials:
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/YOUR_LINKEDIN)
-
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/YOUR_INSTAGRAM)
-
+## 🌐 Socials
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/vivekmishra-dev)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:vivekmishra071105@gmail.com)
 
-
-
-# 💻 Tech Stack:
+# 💻 Tech Stack
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
@@ -49,17 +41,8 @@
 
 ---
 
-# 📊 GitHub Stats:
+# 📊 GitHub Stats
 
 ![](https://github-readme-stats.vercel.app/api?username=vivekmishra071105&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=true)
 
 ![](https://github-readme-streak-stats.herokuapp.com/?user=vivekmishra071105&theme=tokyonight&hide_border=false)
-
-
-
-
-
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
